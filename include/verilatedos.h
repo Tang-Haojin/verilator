@@ -612,6 +612,7 @@ static inline double VL_ROUND(double n) {
 #ifdef _MSC_VER
 # define VL_STRCASECMP _stricmp
 #else
+# include <strings.h>
 # define VL_STRCASECMP strcasecmp
 #endif
 
